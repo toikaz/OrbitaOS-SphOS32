@@ -53,7 +53,7 @@
 ; --- Disk & RTC Shell Commands ---
 %include "DISKCMDS.INC"
 %include "KUPDATE.INC"
-%include "ST2UPDATE.INC"
+%include "ST2UP.INC"
 %include "BUPDATE.INC"
 %include "TIMECMDS.INC"
 
