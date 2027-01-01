@@ -181,6 +181,20 @@ kbd_try:
     ret
 
 .empty:
+    call xhci_kbd_poll
+    mov eax, [kbd_head]
+    cmp eax, [kbd_tail]
+    je .really_empty
+    mov ebx, eax
+    mov eax, [kbd_queue + ebx*4]
+    inc ebx
+    and ebx, 31
+    mov [kbd_head], ebx
+    clc
+    pop edx
+    pop ebx
+    ret
+.really_empty:
     stc
     pop edx
     pop ebx

@@ -63,6 +63,7 @@
 
 ; --- USB Mouse ---
 %include "USBMOUSE.INC"
+%include "DRVXHCI.INC"
 
 ; --- Extended Kernel Subsystems (formerly kernel_ext.inc) ---
 %include "PRINTK.INC"
