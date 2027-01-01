@@ -410,6 +410,7 @@ command_table:
     dd cmd_kupdate_name, cmd_kupdate
     dd cmd_st2update_name, cmd_st2update
     dd cmd_bupdate_name, cmd_bupdate
+    dd cmd_drvxhci_name, cmd_drvxhci
     dd 0
 
 cmd_help_name:     db 'HELP', 0
@@ -465,6 +466,7 @@ cmd_mem_name:      db 'MEM', 0
 cmd_uname_name:    db 'UNAME', 0
 cmd_hostname_name: db 'HOSTNAME', 0
 cmd_uptime_name:   db 'UPTIME', 0
+cmd_drvxhci_name:  db 'DRVXHCI', 0
 cmd_lsdev_name:    db 'LSDEV', 0
 cmd_stat_name:     db 'STAT', 0
 cmd_head_name:     db 'HEAD', 0
