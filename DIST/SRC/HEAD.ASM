@@ -144,7 +144,10 @@ _start:
     mov edx, 1
     call sp_run_path            ; <<< INIT.SP запускается ПОСЛЕ bootlog
 .skip_init_sp:
+    cmp byte [cur_user], 0
+    jne .skip_con_login
     call auth_login             ; Логин
+.skip_con_login:
     
     ; === AUTOEXEC.SP: только после логина и только если init включён ===
     cmp dword [init_sp_enabled], 0
